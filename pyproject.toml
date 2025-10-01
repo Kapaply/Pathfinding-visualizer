@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pathviz"
+version = "0.1.0"
+description = "Pathfinding Visualizer with BFS, Dijkstra and A* (grid-based)"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name="Ryan Medlej", email="medlejryan@gmail.com"}]
+keywords = ["algorithms", "A*", "Dijkstra", "BFS", "visualizer", "graphs", "DSA"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+dependencies = [
+    # Optional deps are kept out of the base install.
+]
+
+[project.optional-dependencies]
+viz = ["pygame>=2.5.0"]
+plots = ["matplotlib>=3.6.0"]
+dev = ["pytest>=7.0", "pytest-benchmark>=4.0"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
