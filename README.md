@@ -5,7 +5,7 @@ I noticed I've been struggling a little bit with DSA, so I decided to make a who
 I figured if I could successfully code a pathfinding visualizer, I surely would understand Djikstras algorithm.
 
 
-https://github.com/ (drop this into your own repo)
+https://github.com/Kapaply
 
 ## Features
 - **Algorithms**: BFS (unweighted shortest path), Dijkstra (weighted), A*(heuristic-guided).
