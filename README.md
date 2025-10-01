@@ -2,7 +2,8 @@
 
 Motivation:
 I noticed I've been struggling a little bit with DSA, so I decided to make a whole project around it.
-I figured if I could successfully code a pathfinding visualizer, I surely would understand Djikstras algorithm.
+I figured if I could successfully code a pathfinding visualizer, I surely would understand Djikstras algorithm, BFS and A*.
+Hopefully this helps others too.
 
 
 https://github.com/Kapaply
